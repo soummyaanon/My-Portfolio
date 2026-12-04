@@ -46,3 +46,8 @@ Before you begin, ensure you have the following installed:
    ```bash
    git clone https://github.com/soummyaanon/My-Portfolio
 
+
+
+## Author
+
+Built by [Soumyaranjan Panda](https://soumyapanda.dev), AI Engineer.
